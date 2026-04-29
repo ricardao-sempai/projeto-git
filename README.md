@@ -1,1 +1,1 @@
-Projeto lixo para tapar o vazio da minha alma
+O gorgonzola é uma variedade de queijo azul fabricado com leite de vaca, originário da localidade de Gorgonzola, nos arredores de Milão, na Itália. A sua massa é cremosa, possuindo um sabor agradável e um aroma intenso.
